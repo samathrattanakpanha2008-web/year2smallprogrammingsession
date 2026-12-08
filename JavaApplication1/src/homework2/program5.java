@@ -3,33 +3,34 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Other/File.java to edit this template
  */
 package homework2;
+
 import java.util.Scanner;
+
 public class program5 {
     public static void main(String args[]) {
-        Scanner input=new Scanner(System.in);
-        int code,base,hour;
-        double rate,total,bonus;
+        Scanner input = new Scanner(System.in);
+        int base, hour;
+        double total, bonus;
         String name;
         System.out.println("code:");
-        code=input.nextInt();
         input.nextLine();
         System.out.println("name:");
-        name=input.nextLine();
+        name = input.nextLine();
         System.out.println("base:");
-        base=input.nextInt();
+        base = input.nextInt();
         System.out.println("hour:");
-        hour=input.nextInt();
-        if(hour<=160){
-            bonus=0;
-        }else if(hour<=170){
-            bonus=(hour-160)*0.5;
-        }else if(hour<=180){
+        hour = input.nextInt();
+        if (hour <= 160) {
+            bonus = 0;
+        } else if (hour <= 170) {
+            bonus = (hour - 160) * 0.5;
+        } else if (hour <= 180) {
             bonus = (10 * 0.5) + ((hour - 170) * 1);
-        }else 
+        } else
             bonus = (10 * 0.5) + (10 * 1) + ((hour - 180) * 1.5);
-        
-        
-         total=base+bonus;
-         System.out.println("total=" +total);
+
+        total = base + bonus;
+        System.out.println(name + " total=" + total);
+        input.close();
     }
 }
